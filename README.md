@@ -1,9 +1,9 @@
-# OpenOSC RAW Viewer v1.0
+# OpenOSC RAW Viewer v1.0.1
 
 Windows desktop viewer for the RAW waveform captures saved by the OpenOSC firmware
 for ZOYI ZT-703S / ZT-706S multimeter-oscilloscopes.
 
-Freeware by Nikonist. Version 1.0, 2026-11-30.
+Freeware by Nikonist, 2026-11-30.
 
 <img src="osc_raw_viewer.png" width="96" alt="OpenOSC RAW Viewer icon">
 
